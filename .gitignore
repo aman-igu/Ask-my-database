@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Secrets — never commit real credentials
+.env
+
+# Logs
+logs/*.jsonl
+
+# OS files
+.DS_Store
+Thumbs.db
